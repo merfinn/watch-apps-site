@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meet the Watch family</title>
+<meta name="description" content="Tiny games and calm helpers made for Apple Watch: dress up a Puff, race a toy car, snowboard, build train tracks, play hide-and-seek, save the town with Pop Cannon, and keep a voice diary from your wrist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0b1a;--bg2:#17132b;--card:#1d1834;--ink:#f6f1ff;--soft:#b9aed6;--line:#2d2650;--accent:#ffd21f;--accent-ink:#1b1640;--pink:#ff5a8a;--mint:#3ee0b0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#33236b 0,transparent 60%),radial-gradient(900px 500px at -10% 10%,#3a1849 0,transparent 55%),var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+h1{font-size:clamp(40px,6.4vw,66px);font-weight:700}
+h1 span{color:var(--accent)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:32em;margin:16px 0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;text-decoration:none;font-size:16px;box-shadow:0 4px 0 #c99a00}
+.btn.ghost{background:transparent;color:var(--soft);box-shadow:none;border:2px dashed var(--line)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:28px}
+.stats b{display:block;font:700 36px/1 Fredoka,sans-serif;color:var(--accent)}
+.stats span{font-size:14px;color:var(--soft)}
+/* honeycomb of round icons, like the watch home screen */
+.comb{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:400px;width:100%;aspect-ratio:416/496;justify-content:center;margin-inline:auto;padding:30px 20px;border-radius:24%;background:#000;box-shadow:0 0 0 12px #26213d,0 0 0 14px #3a3360,0 30px 60px rgb(0 0 0/.5)}
+.comb .row{display:flex;gap:12px;justify-content:center;width:100%}
+.comb .row:nth-child(odd){transform:translateX(-7%)}.comb .row:nth-child(even){transform:translateX(7%)}
+.comb a{display:block;flex:0 0 25%;border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 6px 16px rgb(0 0 0/.5);transition:transform .2s}
+.comb a:hover{transform:scale(1.1)}
+.grp{margin-top:clamp(20px,3vw,40px)}
+.grp>h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+.grp>p{color:var(--soft);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,540px),1fr));gap:22px}
+.app{background:var(--card);border:1px solid var(--line);border-radius:30px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.app.soon{background:linear-gradient(160deg,#2a2160,#1d1834 60%);border-color:#4b3f8a}
+.top{display:flex;gap:16px;align-items:center}
+.top img{width:80px;height:80px;border-radius:50%;flex:none;box-shadow:0 4px 14px rgb(0 0 0/.45)}
+.top h3{font-size:25px}
+.tag{margin:4px 0 0;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--line);color:var(--soft)}
+.chips .price{background:var(--accent);color:var(--accent-ink)}
+.chips .new{background:var(--pink);color:#fff}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 12px}
+.watch{flex:none;width:150px;scroll-snap-align:start;padding:9px;border-radius:44px;background:linear-gradient(160deg,#3d3a4a,#18161f);box-shadow:inset 0 0 0 1px #57536a,0 10px 24px rgb(0 0 0/.45);position:relative}
+.watch::after{content:"";position:absolute;right:-5px;top:30%;width:6px;height:22px;border-radius:3px;background:linear-gradient(#77738a,#3a3747)}
+.watch img{border-radius:34px;background:#000;aspect-ratio:416/496;width:100%;object-fit:cover}
+ul{margin:0;padding-left:20px}
+li{margin:3px 0}
+li::marker{color:var(--accent)}
+.app .btn{align-self:flex-start;margin-top:auto}
+footer.band{text-align:center;border-top:1px solid var(--line)}
+footer h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+footer p{color:var(--soft);margin:0 auto 20px;max-width:36em}
+.note{font-size:13px;color:var(--soft);margin-top:16px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.comb{max-width:380px}.watch{width:130px}}
+@media(prefers-reduced-motion:reduce){.comb a{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1>Meet the <span>Watch</span> family</h1>
+   <p class="lead">Tiny games and calm helpers made for Apple Watch. Turn the Digital Crown, tap, and play for a minute: dress up a Puff, race a toy car, snowboard, build train tracks, play hide-and-seek, save the town, or keep a voice diary right from your wrist. Handmade by one indie developer, with no ads and no tracking.</p>
+   <a class="btn" href="https://apps.apple.com/developer/merve-kavaklioglu/id6838075803">See all on the App Store</a>
+   <div class="stats">
+    <div><b>9</b><span>watch apps</span></div>
+    <div><b>1</b><span>minute to play</span></div>
+    <div><b>0</b><span>ads or tracking</span></div>
+   </div>
+  </div>
+  <div class="comb" id="comb" aria-label="App icons"></div>
+ </div>
+</header>
+<main class="band" style="padding-top:0"><div class="wrap" id="list"></div>
+ <p class="wrap note">Prices are from the German App Store and vary by country. Apps marked "coming soon" are not on the App Store yet.</p>
+</main>
+<footer class="band">
+ <h2>More wrist-size fun is on the way</h2>
+ <p>Every app also has a bigger home on iPhone, iPad or Apple TV, except Pop Cannon, which lives only on your wrist.</p>
+ <a class="btn" href="https://apps.apple.com/developer/merve-kavaklioglu/id6838075803">Open the developer page</a>
+</footer>
+<script>
+{
+const S='https://apps.apple.com/app/id';
+const groups=[
+ {id:'games',t:'Games on your wrist',d:'Quick rounds made for the Digital Crown, with stars and best scores to chase.'},
+ {id:'every',t:'Helpers on your wrist',d:'Tap once to record. Your iPhone does the rest, and everything stays on your devices.'}
+];
+const apps=[
+ {id:'popcannon',g:'games',soon:true,n:'Pop Cannon: Save the Town',t:'Robots, meteors, UFOs and storm clouds are coming. Aim the toy cannon and pop them in the sky.',p:'€1.99',dv:['Apple Watch only'],h:['Turn the crown to aim, hold to fire, let go to make it POP','20 levels across day, sunset, night and storm, each ending with a boss','The last five levels are almost impossible: chase three stars and your best score']},
+ {id:6841447258,g:'games',n:'Puffy Garage',t:'Build your car on the watch, then race it for a minute.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['Pick paint, wheels, roof and a fluffy driver with the crown','One-minute race with ramps, rainbow roads, gifts and a best score','Your builds sync with the garage on your iPhone']},
+ {id:6844710423,g:'games',n:'Puff Snow',t:'Snow School on your wrist: turn the crown and land the trick.',p:'€3.99',dv:['iPhone','iPad','Apple TV'],h:['Stand Up, Glide, Stop and more, step by step','Hold and let go to jump, turn the crown to carve','Three stars for every lesson']},
+ {id:6840620395,g:'games',n:'Puff Rails',t:'A little Daily Track and pocket-size train puzzles.',p:'€4.99',dv:['iPhone','iPad','Apple TV'],h:['Place pieces and close the loop','A new small Daily Track every day','Mochi the conductor rides your track']},
+ {id:6843662984,g:'games',n:'Puff Peek',t:'Hide a puff, ask picture questions, find the hidden friend.',p:'€3.99',dv:['iPhone','iPad','Apple TV'],h:['Choose a puff to hide, then guess with yes-or-no clues','Wrong puffs fall asleep, one by one','Play with Mochi right on the watch']},
+ {id:6824496518,g:'games',n:'Puffy Closet',t:'Dress up a fluffy Puff and check on their day.',p:'€4.99',dv:['iPhone','iPad','Apple TV'],h:['Hats, glasses, outfits and shoes with a turn of the crown','Puff\'s Day: a dance party, naps and snacks around the clock','A Puff of the Day on your watch face']},
+ {id:6846274284,g:'games',soon:true,n:'Puffy Puzzle',t:'Little jigsaw puzzles with the Puffs.',p:'Free to try',dv:['iPhone','iPad','Apple TV'],h:['Puzzles from 3 pieces up, made for tiny hands and big fingers','Stars for every finished picture','Turn the crown to pick a piece']},
+ {id:6832741382,g:'every',n:'Pandy: Voice Diary',t:'"How was your day?" Tap and talk, Pandy writes your diary page.',p:'Free to try',dv:['iPhone','iPad'],h:['Record your evening from the wrist','Recordings wait safely and go to your iPhone','No streaks to lose']},
+ {id:6825372857,g:'every',n:'Talk Summary',t:'Record a conversation from your wrist, get a cozy summary from Bunbun.',p:'Free to try',dv:['iPhone','iPad'],h:['One tap to start, one tap to finish','Summary, key points and action items on your iPhone','Everything stays on your devices']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nshots=id=>({popcannon:4,6824496518:4,6841447258:4,6843662984:4,6840620395:4,6846274284:4}[id]||3);
+const card=a=>`<article class="app${a.soon?' soon':''}" id="app-${a.id}">
+ <div class="top"><img src="img/${a.id}_icon.jpg" alt="" loading="lazy"><div><h3>${esc(a.n)}</h3><p class="tag">${esc(a.t)}</p></div></div>
+ <div class="chips">${a.soon?'<span class="new">Coming soon</span>':''}${a.dv.map(d=>`<span>${a.id=='popcannon'?'':'Also on '}${esc(d)}</span>`).join('')}<span class="price">${esc(a.p)}</span></div>
+ <div class="shots" tabindex="0" aria-label="${esc(a.n)} on Apple Watch">${Array.from({length:nshots(a.id)},(_,k)=>`<div class="watch"><img src="img/${a.id}_w${k}.jpg" alt="${esc(a.n)} on Apple Watch, screen ${k+1}" loading="lazy"></div>`).join('')}</div>
+ <ul>${a.h.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ ${a.soon?'<span class="btn ghost">Coming soon to the App Store</span>':`<a class="btn" href="${S}${a.id}">View on the App Store</a>`}
+</article>`;
+const ic=a=>`<a href="#app-${a.id}" title="${esc(a.n)}"><img src="img/${a.id}_icon.jpg" alt="${esc(a.n)}"></a>`;
+document.getElementById('comb').innerHTML=[0,3,6].map(i=>`<div class="row">${apps.slice(i,i+3).map(ic).join('')}</div>`).join('');
+document.getElementById('list').innerHTML=groups.map(g=>`<section class="grp" id="${g.id}"><h2>${g.t}</h2><p>${g.d}</p><div class="grid">${apps.filter(a=>a.g==g.id).map(card).join('')}</div></section>`).join('');
+}
+</script>
+</body>
+</html>
