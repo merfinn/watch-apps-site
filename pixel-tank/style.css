@@ -1,0 +1,5 @@
+body{margin:0;background:#0d0b1a;color:#f6f1ff;font:17px/1.6 Nunito,system-ui,sans-serif}
+.doc{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1,h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.15}h1{font-size:40px;margin:16px 0}h2{font-size:23px;margin:32px 0 6px;color:#ffd21f}
+a{color:#6ce8ff}.icon{width:112px;border-radius:50%;display:block}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:16px 0}.shots img{width:180px;border-radius:34px;border:6px solid #2d2650;flex:none}
