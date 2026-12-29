@@ -68,10 +68,10 @@ footer p{color:var(--soft);margin:0 auto 20px;max-width:36em}
  <div class="wrap hero">
   <div>
    <h1>Meet the <span>Watch</span> family</h1>
-   <p class="lead">Tiny games and calm helpers made for Apple Watch. Turn the Digital Crown, tap, and play for a minute: dress up a Puff, race a toy car, snowboard, build train tracks, play hide-and-seek, save the town, beat pixel monsters with a tank and a jet, or keep a voice diary right from your wrist. Handmade by one indie developer, with no ads and no tracking.</p>
+   <p class="lead">Tiny games and calm helpers made for Apple Watch. Turn the Digital Crown, tap, and play for a minute: dress up a Puff, race a toy car, snowboard, build train tracks, play hide-and-seek, find a hidden picnic treat, save the town, beat pixel monsters with a tank and a jet, or keep a voice diary right from your wrist. Handmade by one indie developer, with no ads and no tracking.</p>
    <a class="btn" href="https://apps.apple.com/developer/merve-kavaklioglu/id6838075803">See all on the App Store</a>
    <div class="stats">
-    <div><b>11</b><span>watch apps</span></div>
+    <div><b>12</b><span>watch apps</span></div>
     <div><b>1</b><span>minute to play</span></div>
     <div><b>0</b><span>ads or tracking</span></div>
    </div>
@@ -80,11 +80,11 @@ footer p{color:var(--soft);margin:0 auto 20px;max-width:36em}
  </div>
 </header>
 <main class="band" style="padding-top:0"><div class="wrap" id="list"></div>
- <p class="wrap note">Prices are from the German App Store and vary by country. Some free apps offer an optional in-app purchase. Apps marked "coming soon" are not on the App Store yet.</p>
+ <p class="wrap note">Prices are from the German App Store and vary by country. Some free apps offer an optional in-app purchase. Puffy Puzzle is on Apple TV today; its Apple Watch app is not out yet.</p>
 </main>
 <footer class="band">
  <h2>More wrist-size fun is on the way</h2>
- <p>Every app also has a bigger home on iPhone, iPad or Apple TV, except Pop Cannon, Pixel Jet and Pixel Tank, which live only on your wrist.</p>
+ <p>Every app also has a bigger home on iPhone, iPad or Apple TV, except Pop Cannon and Pixel Jet, which live only on your wrist.</p>
  <a class="btn" href="https://apps.apple.com/developer/merve-kavaklioglu/id6838075803">Open the developer page</a>
 </footer>
 <script>
@@ -95,26 +95,27 @@ const groups=[
  {id:'every',t:'Helpers on your wrist',d:'Tap once to record. Your iPhone does the rest, and everything stays on your devices.'}
 ];
 const apps=[
- {id:'popcannon',g:'games',soon:true,n:'Pop Cannon: Save the Town',t:'Robots, meteors, UFOs and storm clouds are coming. Aim the toy cannon and pop them in the sky.',p:'€1.99',dv:['Apple Watch only'],h:['Turn the crown to aim, hold to fire, let go to make it POP','20 levels across day, sunset, night and storm, each ending with a boss','The last five levels are almost impossible: chase three stars and your best score']},
- {id:'pixeljet',g:'games',soon:true,n:'Pixel Jet',t:'An old-school pixel shooter: dodge, blast and beat four monsters.',p:'€1.99',dv:['Apple Watch only'],h:['Turn the crown to steer, the jet fires by itself','20 levels in four worlds, each ending with a boss','Feel the laser coming with two quick taps on your wrist']},
- {id:'pixeltank',g:'games',soon:true,n:'Pixel Tank & Jet',t:'A tank on the road, a jet in the sky: jump, blast and beat four monsters.',p:'€1.99',dv:['Apple Watch only'],h:['Drive the tank or fly the jet, the game plays your partner','Turn the crown to aim or fly, tap to jump or drop a bomb','20 levels in four worlds, each ending with a boss']},
+ {id:'popcannon',s:6850900660,g:'games',fresh:true,n:'Pop Cannon: Save the Town',t:'Robots, meteors, UFOs and storm clouds are coming. Aim the toy cannon and pop them in the sky.',p:'€1.99',dv:['Apple Watch only'],h:['Turn the crown to aim, hold to fire, let go to make it POP','20 levels across day, sunset, night and storm, each ending with a boss','The last five levels are almost impossible: chase three stars and your best score']},
+ {id:'pixeljet',s:6850916001,g:'games',fresh:true,n:'Pixel Jet',t:'An old-school pixel shooter: dodge, blast and beat four monsters.',p:'€1.99',dv:['Apple Watch only'],h:['Turn the crown to steer, the jet fires by itself','20 levels in four worlds, each ending with a boss','Feel the laser coming with two quick taps on your wrist']},
+ {id:'pixeltank',s:6851092296,g:'games',fresh:true,n:'Pixel Tank & Jet',t:'A tank on the road, a jet in the sky: jump, blast and beat four monsters.',p:'€1.99',dv:['Also on Apple TV'],h:['Drive the tank or fly the jet, the game plays your partner','Turn the crown to aim or fly, tap to jump or drop a bomb','20 levels in four worlds, each ending with a boss']},
+ {id:6839568095,g:'games',fresh:true,n:'Puff Patch: Picnic Friends',t:'Which cup hides the treat? Make a plush friend\'s wish come true.',p:'Free',dv:['iPhone','iPad'],h:['A friend wishes for a treat, it hides under a cup, and the cups mix','Three wishes from easy to tricky, with a happy dance for every find','A little six-key piano with eight songs']},
  {id:6841447258,g:'games',n:'Puffy Garage',t:'Build your car on the watch, then race it for a minute.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['Pick paint, wheels, roof and a fluffy driver with the crown','One-minute race with ramps, rainbow roads, gifts and a best score','Your builds sync with the garage on your iPhone']},
- {id:6844710423,g:'games',n:'Puff Snow',t:'Snow School on your wrist: turn the crown and land the trick.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['Stand Up, Glide, Stop and more, step by step','Hold and let go to jump, turn the crown to carve','Three stars for every lesson']},
- {id:6840620395,g:'games',n:'Puff Rails',t:'A little Daily Track and pocket-size train puzzles.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['Place pieces and close the loop','A new small Daily Track every day','Panpan the conductor rides your track']},
- {id:6843662984,g:'games',n:'Puff Peek',t:'Hide a puff, ask picture questions, find the hidden friend.',p:'€3.99',dv:['iPhone','iPad','Apple TV'],h:['Choose a puff to hide, then guess with yes-or-no clues','Wrong puffs fall asleep, one by one','Play with Mochi right on the watch']},
+ {id:6844710423,g:'games',n:'Puff Snow',t:'Snow School on your wrist: turn the crown and land the trick.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['New: gentle taps on your wrist while you ride','Stand Up, Glide, Stop and more, step by step','Hold and let go to jump, turn the crown to carve','Three stars for every lesson']},
+ {id:6840620395,g:'games',n:'Puff Rails',t:'A little Daily Track and pocket-size train puzzles.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['New: bigger puzzles, and gentle taps as the train rolls','3 puzzles are free; one purchase opens all 12 and the Daily Track','Panpan the conductor rides your track']},
+ {id:6843662984,g:'games',n:'Puff Peek',t:'Hide a puff, ask picture questions, find the hidden friend.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['Choose a puff to hide, then guess with yes-or-no clues','Wrong puffs fall asleep, one by one','Play with Mochi right on the watch']},
  {id:6824496518,g:'games',n:'Puffy Closet',t:'Dress up a fluffy Puff and check on their day.',p:'Free',dv:['iPhone','iPad','Apple TV'],h:['Hats, glasses, outfits and shoes with a turn of the crown','Puff\'s Day: a dance party, naps and snacks around the clock','A Puff of the Day on your watch face']},
- {id:6846274284,g:'games',soon:true,n:'Puffy Puzzle',t:'Little jigsaw puzzles with the Puffs.',p:'Free to try',dv:['iPhone','iPad','Apple TV'],h:['Puzzles from 3 pieces up, made for tiny hands and big fingers','Stars for every finished picture','Turn the crown to pick a piece']},
+ {id:6846274284,g:'games',soon:true,s:6846274284,n:'Puffy Puzzle',t:'Little jigsaw puzzles with the Puffs. Out now on Apple TV, coming soon to your wrist.',p:'Free to try',dv:['Apple TV'],h:['Puzzles from 3 pieces up, made for tiny hands and big fingers','Stars for every finished picture','Turn the crown to pick a piece']},
  {id:6832741382,g:'every',n:'Pandy: Voice Diary',t:'"How was your day?" Tap and talk, Pandy writes your diary page.',p:'Free to try',dv:['iPhone','iPad'],h:['Record your evening from the wrist','Recordings wait safely and go to your iPhone','No streaks to lose']},
  {id:6825372857,g:'every',n:'Talk Summary',t:'Record a conversation from your wrist, get a cozy summary from Bunbun.',p:'Free to try',dv:['iPhone','iPad'],h:['One tap to start, one tap to finish','Summary, key points and action items on your iPhone','Everything stays on your devices']}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const nshots=id=>({popcannon:4,pixeljet:4,pixeltank:4,6824496518:4,6841447258:4,6843662984:4,6840620395:4,6846274284:4}[id]||3);
+const nshots=id=>({popcannon:6,pixeljet:7,pixeltank:7,6824496518:4,6839568095:5,6843662984:5,6840620395:4,6846274284:4}[id]||3);
 const card=a=>`<article class="app${a.soon?' soon':''}" id="app-${a.id}">
  <div class="top"><img src="img/${a.id}_icon.jpg" alt="" loading="lazy"><div><h3>${esc(a.n)}</h3><p class="tag">${esc(a.t)}</p></div></div>
- <div class="chips">${a.soon?'<span class="new">Coming soon</span>':''}${a.dv.map(d=>`<span>${typeof a.id=='string'?'':'Also on '}${esc(d)}</span>`).join('')}<span class="price">${esc(a.p)}</span></div>
+ <div class="chips">${a.soon?'<span class="new">Coming soon to Apple Watch</span>':a.fresh?'<span class="new">New</span>':''}${a.dv.map(d=>`<span>${typeof a.id=='string'?'':'Also on '}${esc(d)}</span>`).join('')}<span class="price">${esc(a.p)}</span></div>
  <div class="shots" tabindex="0" aria-label="${esc(a.n)} on Apple Watch">${Array.from({length:nshots(a.id)},(_,k)=>`<div class="watch"><img src="img/${a.id}_w${k}.jpg" alt="${esc(a.n)} on Apple Watch, screen ${k+1}" loading="lazy"></div>`).join('')}</div>
  <ul>${a.h.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
- ${a.soon?'<span class="btn ghost">Coming soon to the App Store</span>':`<a class="btn" href="${S}${a.id}">View on the App Store</a>`}
+ <a class="btn" href="${S}${a.s||a.id}">${a.soon?'See the Apple TV app':'View on the App Store'}</a>
 </article>`;
 const ic=a=>`<a href="#app-${a.id}" title="${esc(a.n)}"><img src="img/${a.id}_icon.jpg" alt="${esc(a.n)}"></a>`;
 document.getElementById('comb').innerHTML=[0,3,6,9].map(i=>`<div class="row">${apps.slice(i,i+3).map(ic).join('')}</div>`).join('');
